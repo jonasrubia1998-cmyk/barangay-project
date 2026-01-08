@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Barangay Service Request System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Barangay Service Request Management System</h1>
+
+  <form id="requestForm">
+    <label>Resident Name</label><br>
+    <input type="text" id="name" placeholder="Enter full name" required><br><br>
+
+    <label>Select Service</label><br>
+    <select id="service">
+      <option value="Barangay Clearance">Barangay Clearance</option>
+      <option value="Certificate of Residency">Certificate of Residency</option>
+      <option value="Complaint Report">Complaint Report</option>
+    </select><br><br>
+
+    <button type="submit">Submit Request</button>
+  </form>
+
+  <h2>Request List</h2>
+  <ul id="requestList"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>
